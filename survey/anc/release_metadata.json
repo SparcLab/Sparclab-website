@@ -55,5 +55,22 @@
   "editorial_revision": {
     "date": "2026-11-14",
     "description": "Consistent survey terminology and acknowledgement of the ADC Performance Survey inspiration; literature snapshot and measurements unchanged."
+  },
+  "arxiv": {
+    "identifier": "2612.43600",
+    "url": "https://arxiv.org/abs/2612.43600",
+    "title": "Human Body Communication: A Living Survey of Integrated Circuits and Channel Models",
+    "author": "Shreyas Sen",
+    "submission_date": "2026-11-14",
+    "announcement_date": "2026-12-29",
+    "primary_category": "cs.DL",
+    "secondary_categories": [
+      "eess.SP"
+    ],
+    "status": "Public arXiv preprint; announcement does not establish peer review"
+  },
+  "web_revision": {
+    "date": "2026-12-29",
+    "description": "Added verified arXiv abstract links near the PDF and in the citation. Literature snapshot and records unchanged."
   }
 }

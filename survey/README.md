@@ -44,3 +44,7 @@ The branch updates only HBC_Survey.html and the survey/ directory. Merging or de
 ## Naming and inspiration (14 November 2026)
 
 Use **HBC Survey** for the website and **Human Body Communication: A Living Survey of Integrated Circuits and Channel Models** for the paper. Describe the resource as a continuously maintained literature and performance survey; its PDF is a dated, citable snapshot. Use **Publication Catalogue** for the reference-list sections. The resource was inspired by Boris Murmann's [ADC Performance Survey](https://github.com/bmurmann/ADC-survey). The literature snapshot remains 13 November 2026.
+
+## arXiv announcement (29 December 2026)
+
+The survey is publicly available at [arXiv:2612.43600](https://arxiv.org/abs/2612.43600), by Shreyas Sen. The public record lists cs.DL as primary and eess.SP as secondary. This is a preprint announcement, not evidence of peer review. The page links to the canonical abstract from the PDF feature and citation; `anc/release_metadata.json` stores the verified link used by `anc/build_page.py`. The literature snapshot remains 13 November 2026, with all 337 records unchanged.
